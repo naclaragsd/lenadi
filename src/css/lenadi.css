@@ -444,13 +444,13 @@ h3 {
   animation: fillGrow 900ms ease both;
 }
 
-.purple { background: var(--primary); }
-.blue { background: #38BDF8; }
-.green { background: #34D399; }
-.coral { background: #FB7185; }
-.amber { background: #F5B700; }
-.teal { background: #2F8F9D; }
-.stone { background: #A8AFBD; }
+.progress-fill.purple { background: #7C3AED; }
+.progress-fill.blue { background: #2563EB; }
+.progress-fill.green { background: #15803D; }
+.progress-fill.coral { background: #BE123C; }
+.progress-fill.amber { background: #B45309; }
+.progress-fill.teal { background: #0F766E; }
+.progress-fill.stone { background: #64748B; }
 
 /* Dashboard cards */
 .summary-grid,
@@ -577,7 +577,7 @@ h3 {
 .lavender { color: #7C3AED; background: #EEE6FF; }
 .sky { color: #2563EB; background: #E2EFFF; }
 .mint { color: #15803D; background: #DDF8E6; }
-.amber { color: #EA580C; background: #FFF0DA; }
+.summary-marker.amber { color: #EA580C; background: #FFF0DA; }
 
 .content-grid.two-columns {
   display: grid;
@@ -745,13 +745,13 @@ h3 {
   border-radius: 50%;
 }
 
-.purple-dot { background: var(--primary); }
-.blue-dot { background: #38BDF8; }
-.green-dot { background: #34D399; }
-.coral-dot { background: #FB7185; }
-.amber-dot { background: #F5B700; }
-.teal-dot { background: #2F8F9D; }
-.stone-dot { background: #E7EAF0; }
+.purple-dot { background: #7C3AED; }
+.blue-dot { background: #2563EB; }
+.green-dot { background: #15803D; }
+.coral-dot { background: #BE123C; }
+.amber-dot { background: #B45309; }
+.teal-dot { background: #0F766E; }
+.stone-dot { background: #64748B; }
 
 .progress-row {
   display: grid;

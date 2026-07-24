@@ -420,23 +420,50 @@ function updateTask(taskData) {
     return;
   }
 
+  const currentTitle =
+    task.title ?? "";
+
+  const currentSubjectId =
+    Number(task.subjectId);
+
+  const currentDueDate =
+    task.dueDate ?? "";
+
+  const currentDescription =
+    task.description ?? "";
+
+  const updatedTitle =
+    taskData.title ?? "";
+
+  const updatedSubjectId =
+    Number(taskData.subjectId);
+
+  const updatedDueDate =
+    taskData.dueDate ?? "";
+
+  const updatedDescription =
+    taskData.description ?? "";
+
   const hasChanges =
-    task.title !== taskData.title ||
-    task.subjectId !== taskData.subjectId ||
-    task.dueDate !== taskData.dueDate ||
-    task.description !== taskData.description;
+    currentTitle !== updatedTitle ||
+    currentSubjectId !== updatedSubjectId ||
+    currentDueDate !== updatedDueDate ||
+    currentDescription !== updatedDescription;
 
   if (!hasChanges) {
-    setTaskFormError("No changes were detected.");
+    setTaskFormError(
+      "No changes were detected."
+    );
+
     return;
   }
 
   clearTaskFormError();
 
-  task.title = taskData.title;
-  task.subjectId = taskData.subjectId;
-  task.dueDate = taskData.dueDate;
-  task.description = taskData.description;
+  task.title = updatedTitle;
+  task.subjectId = updatedSubjectId;
+  task.dueDate = updatedDueDate;
+  task.description = updatedDescription;
 
   persistTasks();
   closeAllModals();
@@ -967,6 +994,16 @@ function setupTaskEvents() {
   elements.taskSubjectSelect?.addEventListener(
     "change",
     clearTaskFormError
+  );
+
+  elements.taskDueDateInput?.addEventListener(
+  "input",
+  clearTaskFormError
+  );
+
+  elements.taskDescriptionInput?.addEventListener(
+  "input",
+  clearTaskFormError
   );
 
   if (elements.subjectFilter) {
