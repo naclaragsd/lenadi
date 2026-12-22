@@ -105,13 +105,6 @@ Features and priorities may evolve as the project grows.
 - [ ] Synchronize subjects, tasks, and progress
 - [ ] Handle loading and connection states
 
-## Personalization
-
-- [ ] Dark mode
-- [ ] Custom subject icons
-- [ ] User preferences
-- [ ] Additional subject customization options
-
 ---
 
 # 🤖 Version 3 — AI Learning Assistant
@@ -183,6 +176,13 @@ Potential long-term features include:
 - [ ] Shared notes
 - [ ] Gamification
 - [ ] Achievement system
+
+## Personalization
+
+- [ ] Dark mode
+- [ ] Custom subject icons
+- [ ] User preferences
+- [ ] Additional subject customization options
 
 ---
 
