@@ -30,6 +30,8 @@ This document defines the business rules for Version 1 of Lenadi. These rules es
 
 **BR09** – If a task has a deadline, the due date must be provided.
 
+**BR19** – Two tasks in the same subject cannot have the same title.
+
 ---
 
 # Filtering Rules
