@@ -82,6 +82,7 @@ Version 1 was intentionally developed without frameworks to strengthen core HTML
 | [Test Cases](docs/07-test-cases.md) | Functional validation scenarios |
 | [Roadmap](docs/06-roadmap.md) | Planned project evolution |
 | [V2 Architecture](docs/08-architecture-v2.md) | Backend structure planned for Version 2 (routes, controllers, and services) |
+| [V2 Database Design](docs/09-database-v2.md) | Tables, relationships, and rules for Version 2 |
 
 ---
 
